@@ -1,8 +1,8 @@
-## Name
+## Name : NAVINKUMAR.S
 
-## Register No
+## Register No : 212224110041
 
-## Exp no:
+## Exp no: 03
 
 # Automatic Street Light Controller Using LDR
 
@@ -104,10 +104,47 @@ In audio compressors, this property is applicable.
 * Energy-saving lighting systems
 
 ## Program
+```
+int sensorPin = A0; 
+int sensorValue = 0; 
+int percentage;
+int darkValue=4095;
+int brightValue=0;
 
+void setup() 
+{
+Serial.begin(9600); 
+pinMode(13, OUTPUT);
+pinMode(sensorPin,INPUT);
+}
+void loop() 
+{
+  sensorValue = analogRead(sensorPin);
+  percentage = map(sensorValue, darkValue, brightValue, 0, 100);
+
+  Serial.print("OUTPUT: sensor value ");
+  Serial.print(sensorValue); 
+  Serial.println(percentage); 
+  delay(500);
+  if(percentage<=40)
+  {
+  digitalWrite(13, HIGH);  
+  delay(500);
+  }
+  else
+  {
+  digitalWrite(13, LOW);  
+  delay(500);
+  }
+}
+```
 ## Circuit Diagram
 
 ## Output
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/da4dfe1d-d66e-42d8-a674-78305707196d" />
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/4fe04ec6-4f19-461d-9599-518835180366" />
 
 ## Result
 
