@@ -1,10 +1,10 @@
+# Automatic Street Light Controller Using LDR
+
 ## Name : NAVINKUMAR.S
 
 ## Register No : 212224110041
 
 ## Exp no: 03
-
-# Automatic Street Light Controller Using LDR
 
 ## Aim
 
